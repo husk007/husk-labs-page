@@ -54,7 +54,7 @@ def label(num, text):
 
 
 def ext(url, text, cls="link"):
-    return f'<a class="{cls}" href="{escape(url)}">{text}{ARROW}</a>'
+    return f'<a class="{cls}" href="{escape(url)}" rel="noreferrer">{text}{ARROW}</a>'
 
 
 def head(title, desc, root, path, other):
@@ -118,7 +118,7 @@ def header(root, home, switch):
 def footer(root, home, privacy):
     big = [("aplikacje", t("Aplikacje", "Apps")), ("strony", t("Strony", "Web")),
            ("proces", t("Proces", "Process")), ("kontakt", t("Kontakt", "Contact"))]
-    proj = "".join(f'<li><a href="{escape(p["links"][0]["url"])}">{pick(p.get("short", p["name"]))}</a></li>' for p in DATA["projects"])
+    proj = "".join(f'<li><a href="{escape(p["links"][0]["url"])}" rel="noreferrer">{pick(p.get("short", p["name"]))}</a></li>' for p in DATA["projects"])
     return f"""<footer class="foot">
 <div class="wrap">
 <div class="foot-top">
@@ -202,7 +202,7 @@ def webs(root):
     for p in (p for p in DATA["projects"] if p["group"] == "web"):
         l = p["links"][0]
         out += f"""<article class="site" id="p-{p['id']}">
-<a class="shot" href="{escape(l['url'])}" tabindex="-1" aria-hidden="true"><img src="{root}assets/img/{p['image']}" alt="" width="1280" height="800" loading="lazy"></a>
+<a class="shot" href="{escape(l['url'])}" rel="noreferrer" tabindex="-1" aria-hidden="true"><img src="{root}assets/img/{p['image']}" alt="" width="1280" height="800" loading="lazy"></a>
 <div class="site-txt"><h3>{pick(p['name'])}</h3><p class="tags">{pick(p['tags'])}</p>
 <p class="desc">{pick(p['desc'])}</p>{ext(l['url'], pick(l))}</div>
 </article>
