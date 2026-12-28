@@ -1,0 +1,85 @@
+{
+  "projects": [
+    {
+      "id": "kod-paczki", "group": "app", "name": "Kod Paczki",
+      "platform": "ANDROID / GARMIN", "version": "BETA",
+      "status": "test",
+      "tags": {"pl": "ANDROID · WEAR OS · GARMIN · TESTY BETA", "en": "ANDROID · WEAR OS · GARMIN · BETA"},
+      "desc": {
+        "pl": "Kod odbioru paczki od razu na zegarku, jako duży numer albo QR. Kody rozpoznaje telefon i zostają one lokalnie na Twoich urządzeniach.",
+        "en": "Your parcel pickup code right on your watch, as a large number or a QR code. The phone reads the codes and they stay on your own devices."
+      },
+      "links": [
+        {"pl": "Strona aplikacji", "en": "App page", "url": "https://husk007.github.io/op-garmin-site/"},
+        {"pl": "Prywatność", "en": "Privacy", "url": "https://husk007.github.io/op-garmin-site/privacy-policy.html"}
+      ]
+    },
+    {
+      "id": "marioosh", "group": "app", "name": {"pl": "Marioosh & Darioosh: Klątwa Katoblepasa", "en": "Marioosh & Darioosh: The Curse of Katoblepas"},
+      "short": "Marioosh & Darioosh",
+      "platform": "PC / MOBILE / WEB", "version": "v0.3",
+      "status": "dev",
+      "tags": {"pl": "GRA · OPEN SOURCE · W BUDOWIE · v0.3", "en": "GAME · OPEN SOURCE · IN DEVELOPMENT · v0.3"},
+      "desc": {
+        "pl": "Platformówka 2D o dwóch braciach, ośmiu planetach i jednym przedłużaczu. 32 poziomy, 8 bossów i co-op na jednej klawiaturze.",
+        "en": "A 2D platformer about two brothers, eight planets and one extension cord. 32 levels, 8 bosses and co-op on a single keyboard."
+      },
+      "links": [{"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/Marioosh"}]
+    },
+    {
+      "id": "organize-roms", "group": "app", "name": "Organize ROMs",
+      "platform": "WINDOWS", "version": "v1.2.1",
+      "status": "active",
+      "tags": {"pl": "WINDOWS · PYTHON · OPEN SOURCE · v1.2.1", "en": "WINDOWS · PYTHON · OPEN SOURCE · v1.2.1"},
+      "desc": {
+        "pl": "Porządkuje kolekcję ROM-ów do emulatorów: rozkłada pliki po folderach i tworzy gamelist.xml. Każdą zmianę cofniesz na podstawie logu.",
+        "en": "Tidies up a ROM collection for emulators: sorts files into folders and builds gamelist.xml. Every change can be undone from the log."
+      },
+      "links": [{"pl": "Pobierz z GitHuba", "en": "Get it on GitHub", "url": "https://github.com/husk007/Organize-ROMs-Script"}]
+    },
+    {
+      "id": "quiz", "group": "web", "name": {"pl": "Świąteczny quiz", "en": "Christmas Quiz"},
+      "platform": "WEB", "version": "2026",
+      "status": "online",
+      "tags": {"pl": "WEB · JS · WIELOOSOBOWA · DARMOWA", "en": "WEB · JS · MULTIPLAYER · FREE · IN POLISH"},
+      "desc": {
+        "pl": "Quiz na rodzinny wieczór: jedna osoba zakłada grę, reszta skanuje kod QR i odpowiada na swoich telefonach. 800 pytań, tryb na telewizor, bez kont i instalacji.",
+        "en": "A quiz for a family evening: one person starts the game, everyone else scans a QR code and answers on their own phone. 800 questions, a TV mode, no accounts, nothing to install."
+      },
+      "image": "quiz.jpg",
+      "links": [{"pl": "Otwórz stronę", "en": "Open site", "url": "https://husk007.github.io/quiz/"}]
+    },
+    {
+      "id": "etno", "group": "web", "name": "Etno Planszówki",
+      "platform": "WEB", "version": "2026",
+      "status": "online",
+      "tags": {"pl": "WEB · HTML / JS · 15 GIER · DARMOWA", "en": "WEB · HTML / JS · 15 GAMES · FREE · IN POLISH"},
+      "desc": {
+        "pl": "15 tradycyjnych gier planszowych z różnych stron świata, dla dwojga albo z komputerem na trzech poziomach. Nieoficjalny projekt inspirowany Etno Warsztatami.",
+        "en": "15 traditional board games from around the world, for two players or against the computer at three levels. An unofficial project inspired by Etno Warsztaty."
+      },
+      "image": "etno.jpg",
+      "links": [{"pl": "Otwórz stronę", "en": "Open site", "url": "https://husk007.github.io/etno-planszowki/"}]
+    },
+    {
+      "id": "qr", "group": "web", "name": {"pl": "Gry w kodach QR", "en": "Games in QR codes"},
+      "platform": "WEB", "version": "2026",
+      "status": "online",
+      "tags": {"pl": "WEB · EKSPERYMENT · DO 2953 BAJTÓW", "en": "WEB · EXPERIMENT · UP TO 2953 BYTES · IN POLISH"},
+      "desc": {
+        "pl": "Każda gra mieści się w całości w jednym kodzie QR. Skanujesz telefonem, stukasz w link i grasz.",
+        "en": "Each game fits entirely inside a single QR code. Scan it with your phone, tap the link and play."
+      },
+      "image": "qr.jpg",
+      "links": [{"pl": "Otwórz stronę", "en": "Open site", "url": "https://husk007.github.io/qr/"}]
+    }
+  ],
+  "log": [
+    {"date": "2026-12-27", "id": "quiz", "pl": "Świąteczny quiz: powrót do gry z zachowaniem punktów", "en": "Christmas Quiz: rejoin a game and keep your points"},
+    {"date": "2026-12-23", "id": "etno", "pl": "Etno Planszówki: premiera z 15 grami", "en": "Etno Planszówki: launched with 15 games"},
+    {"date": "2026-11-25", "id": "qr", "pl": "Gry w kodach QR: emulator CHIP-8 w jednym kodzie", "en": "Games in QR codes: a CHIP-8 emulator in a single code"},
+    {"date": "2026-11-15", "id": "marioosh", "pl": "Marioosh & Darioosh: nowy projekt poziomów v0.4", "en": "Marioosh & Darioosh: new v0.4 level design"},
+    {"date": "2026-11-15", "id": "kod-paczki", "pl": "Kod Paczki: odświeżona polityka prywatności", "en": "Kod Paczki: refreshed privacy policy"},
+    {"date": "2026-11-02", "id": "organize-roms", "pl": "Organize ROMs 1.2.1: koniec z nadpisywaniem plików", "en": "Organize ROMs 1.2.1: files no longer get overwritten"}
+  ]
+}
