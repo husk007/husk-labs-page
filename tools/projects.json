@@ -1,6 +1,20 @@
 {
   "projects": [
     {
+      "id": "drive-deck", "group": "app", "name": "Drive Deck",
+      "platform": "ANDROID / ANDROID AUTO", "version": "v1.0.0",
+      "status": "test",
+      "tags": {"pl": "ANDROID · ANDROID AUTO · PULPIT DO AUTA · v1.0.0", "en": "ANDROID · ANDROID AUTO · CAR DASHBOARD · v1.0.0"},
+      "desc": {
+        "pl": "Pulpit samochodowy z własnym ekranem w Android Auto: zegar, pogoda i miejsce, powiadomienia, odtwarzana muzyka, wskazówki nawigacji i aktualności z okolicy. Żywe tapety polskich miast i regionów zmieniają się z porą dnia, pogodą i świętami.",
+        "en": "A car dashboard with its own Android Auto screen: clock, weather and place, notifications, now playing, navigation prompts and local news. Live wallpapers of Polish cities and regions change with the time of day, the weather and the holidays."
+      },
+      "links": [
+        {"pl": "Pobierz APK", "en": "Download APK", "url": "https://github.com/husk007/Drive-Deck/releases/latest"},
+        {"pl": "Instrukcja", "en": "Guide (Polish)", "url": "https://github.com/husk007/Drive-Deck#instalacja"}
+      ]
+    },
+    {
       "id": "kod-paczki", "group": "app", "name": "Kod Paczki",
       "platform": "ANDROID / GARMIN", "version": "BETA",
       "status": "test",
@@ -101,6 +115,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-29", "id": "drive-deck", "pl": "Drive Deck 1.0.0: nowa aplikacja na stronie, APK do pobrania", "en": "Drive Deck 1.0.0: added to the site, APK to download"},
     {"date": "2026-12-28", "id": "hania-tyska", "pl": "Hania i Tyśka 3D: nowa gra na stronie", "en": "Hannah & Tilly 3D: added to the site"},
     {"date": "2026-12-28", "id": "matkonkurs", "pl": "MatKonkurs: dodano link do strony na żywo", "en": "MatKonkurs: added a link to the live site"},
     {"date": "2026-12-28", "id": "matkonkurs", "pl": "MatKonkurs: nowy projekt na stronie", "en": "MatKonkurs: added to the site"},
