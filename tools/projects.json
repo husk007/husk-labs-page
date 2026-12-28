@@ -27,6 +27,17 @@
       "links": [{"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/Marioosh"}]
     },
     {
+      "id": "matkonkurs", "group": "app", "name": "MatKonkurs",
+      "platform": "ANDROID / WEB", "version": "v1.0",
+      "status": "dev",
+      "tags": {"pl": "ANDROID · WEB/PWA · W BUDOWIE", "en": "ANDROID · WEB/PWA · IN PROGRESS"},
+      "desc": {
+        "pl": "Trening matematyczny dla dzieci ze szkół podstawowych, w formatach inspirowanych znanymi polskimi konkursami. Generator za każdym razem tworzy nowe, oryginalne zadania — offline na Androidzie i w przeglądarce, bez kopiowania cudzych treści.",
+        "en": "Math practice for primary-school kids, in formats inspired by well-known Polish math contests. The generator creates fresh, original tasks every time — offline on Android and in the browser, without copying anyone else's material."
+      },
+      "links": [{"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/MatKonkurs-"}]
+    },
+    {
       "id": "organize-roms", "group": "app", "name": "Organize ROMs",
       "platform": "WINDOWS", "version": "v1.2.1",
       "status": "active",
@@ -75,6 +86,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-28", "id": "matkonkurs", "pl": "MatKonkurs: nowy projekt na stronie", "en": "MatKonkurs: added to the site"},
     {"date": "2026-12-27", "id": "quiz", "pl": "Świąteczny quiz: powrót do gry z zachowaniem punktów", "en": "Christmas Quiz: rejoin a game and keep your points"},
     {"date": "2026-12-23", "id": "etno", "pl": "Etno Planszówki: premiera z 15 grami", "en": "Etno Planszówki: launched with 15 games"},
     {"date": "2026-11-25", "id": "qr", "pl": "Gry w kodach QR: emulator CHIP-8 w jednym kodzie", "en": "Games in QR codes: a CHIP-8 emulator in a single code"},
