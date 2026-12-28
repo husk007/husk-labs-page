@@ -67,6 +67,21 @@
       ]
     },
     {
+      "id": "vcmi-lan", "group": "app", "name": {"pl": "VCMI: wspólne mody w sieci LAN", "en": "VCMI: shared mods over LAN"},
+      "short": "VCMI LAN",
+      "platform": "WINDOWS / LINUX / ANDROID", "version": "BETA",
+      "status": "test",
+      "tags": {"pl": "FORK VCMI · OPEN SOURCE · GRA W SIECI LAN · TESTY BETA", "en": "VCMI FORK · OPEN SOURCE · LAN MULTIPLAYER · BETA"},
+      "desc": {
+        "pl": "Rozszerzenie VCMI, otwartego silnika do Heroes of Might and Magic III. Gdy dołączasz do gry w sieci LAN, host przesyła brakujące mody, a gra sama włącza ten sam zestaw i po rozgrywce przywraca Twoje ustawienia. Nie trzeba niczego instalować ani przełączać na każdym urządzeniu. Powstało, żebyśmy z żoną znów mogli grać razem mimo różnych modów; zrobione z pomocą Claude. Wymaga własnych plików oryginalnej gry, których projekt nie rozpowszechnia. Heroes of Might and Magic jest znakiem towarowym Ubisoft; projekt nie jest z nimi powiązany.",
+        "en": "An extension of VCMI, the open-source engine for Heroes of Might and Magic III. When you join a LAN game, the host sends the missing mods, the game switches to the same set on its own and restores your settings afterwards. Nothing to install or toggle on each device. Made so my wife and I could play together again despite different mods; built with the help of Claude. Requires your own original game files, which the project does not distribute. Heroes of Might and Magic is a trademark of Ubisoft; this project is not affiliated with them."
+      },
+      "links": [
+        {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/vcmi/tree/ccr-acf01786-wxedmj"},
+        {"pl": "Co zmienia fork", "en": "What the fork changes", "url": "https://github.com/husk007/vcmi/blob/ccr-acf01786-wxedmj/FORK.md"}
+      ]
+    },
+    {
       "id": "organize-roms", "group": "app", "name": "Organize ROMs",
       "platform": "WINDOWS", "version": "v1.2.1",
       "status": "active",
@@ -115,6 +130,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-29", "id": "vcmi-lan", "pl": "VCMI LAN: nowy projekt na stronie, szukamy testerów", "en": "VCMI LAN: added to the site, looking for testers"},
     {"date": "2026-12-29", "id": "drive-deck", "pl": "Drive Deck 1.0.0: nowa aplikacja na stronie, APK do pobrania", "en": "Drive Deck 1.0.0: added to the site, APK to download"},
     {"date": "2026-12-28", "id": "hania-tyska", "pl": "Hania i Tyśka 3D: nowa gra na stronie", "en": "Hannah & Tilly 3D: added to the site"},
     {"date": "2026-12-28", "id": "matkonkurs", "pl": "MatKonkurs: dodano link do strony na żywo", "en": "MatKonkurs: added a link to the live site"},
