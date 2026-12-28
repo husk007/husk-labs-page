@@ -247,8 +247,8 @@ def home_page():
     mail = f'<a href="mailto:{MAIL}">{MAIL}</a>'
     faq = [
         (t("Gdzie mogę pobrać aplikacje huSk?", "Where can I get huSk apps?"),
-         t("Projekty przeglądarkowe działają od razu z linków na tej stronie, bez instalacji. Marioosh & Darioosh i Organize ROMs są na GitHubie. Kod Paczki jest w fazie beta. Gdy aplikacja trafi do Google Play, link pojawi się na liście.",
-           "Browser projects run straight from the links on this page, with nothing to install. Marioosh & Darioosh and Organize ROMs are on GitHub. Kod Paczki is in beta. Once an app reaches Google Play, its link will appear on the list.").replace("&", "&amp;")),
+         t("Projekty przeglądarkowe działają od razu z linków na tej stronie, bez instalacji. Marioosh & Darioosh i Organize ROMs są na GitHubie. Drive Deck pobierzesz jako plik APK z wydań na GitHubie. Kod Paczki jest w fazie beta. Gdy aplikacja trafi do Google Play, link pojawi się na liście.",
+           "Browser projects run straight from the links on this page, with nothing to install. Marioosh & Darioosh and Organize ROMs are on GitHub. Drive Deck is an APK download from its GitHub releases. Kod Paczki is in beta. Once an app reaches Google Play, its link will appear on the list.").replace("&", "&amp;")),
         (t("Czy aplikacje są darmowe?", "Are the apps free?"),
          t("Większość narzędzi udostępniam za darmo albo w prostym, przejrzystym modelu bez ukrytych pułapek. Opis każdego projektu mówi, na jakim jest etapie.",
            "Most tools are free or use a simple, transparent model with no hidden traps. Each project’s description says what stage it is at.")),
