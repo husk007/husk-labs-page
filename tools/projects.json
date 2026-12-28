@@ -27,6 +27,18 @@
       "links": [{"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/Marioosh"}]
     },
     {
+      "id": "hania-tyska", "group": "app", "name": {"pl": "Hania, Tyśka i Szajka Brudziaków 3D", "en": "Hannah, Tilly and the Grubby Gang 3D"},
+      "short": {"pl": "Hania i Tyśka 3D", "en": "Hannah & Tilly 3D"},
+      "platform": "ANDROID / PC", "version": "v0.4.12",
+      "status": "test",
+      "tags": {"pl": "GRA DLA DZIECI · 3D · GRA FANOWSKA · v0.4.12", "en": "KIDS' GAME · 3D · FAN GAME · v0.4.12"},
+      "desc": {
+        "pl": "Przygoda 3D w 23 rozdziałach: zmniejszone siostry przemierzają swój pokój, po polsku i angielsku. Gra fanowska inspirowana książką „Hania, Tyśka i Szajka Brudziaków” Abelarda Gizy. Wszelkie prawa do postaci, historii, wyglądu i charakteru postaci należą do Pana Abelarda Gizy. Gra jest bezpłatna i ma pogłębić zainteresowanie jego książką.",
+        "en": "A 3D adventure in 23 chapters: two shrunken sisters explore their bedroom, in Polish and English. A fan game inspired by the book “Hania, Tyśka i Szajka Brudziaków” by Abelard Giza. All rights to the characters, story, appearance and personalities of the characters belong to Mr Abelard Giza. The game is free and aims to deepen interest in his book."
+      },
+      "links": [{"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/hania-tyska-szajka-brudziakow-gra"}]
+    },
+    {
       "id": "matkonkurs", "group": "app", "name": "MatKonkurs",
       "platform": "ANDROID / WEB", "version": "v1.0",
       "status": "dev",
@@ -89,6 +101,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-28", "id": "hania-tyska", "pl": "Hania i Tyśka 3D: nowa gra na stronie", "en": "Hannah & Tilly 3D: added to the site"},
     {"date": "2026-12-28", "id": "matkonkurs", "pl": "MatKonkurs: dodano link do strony na żywo", "en": "MatKonkurs: added a link to the live site"},
     {"date": "2026-12-28", "id": "matkonkurs", "pl": "MatKonkurs: nowy projekt na stronie", "en": "MatKonkurs: added to the site"},
     {"date": "2026-12-27", "id": "quiz", "pl": "Świąteczny quiz: powrót do gry z zachowaniem punktów", "en": "Christmas Quiz: rejoin a game and keep your points"},
