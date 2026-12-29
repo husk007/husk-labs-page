@@ -93,6 +93,18 @@
       "links": [{"pl": "Pobierz z GitHuba", "en": "Get it on GitHub", "url": "https://github.com/husk007/Organize-ROMs-Script"}]
     },
     {
+      "id": "skoczny-krolik", "group": "web", "name": "Skoczny Królik",
+      "platform": "WEB", "version": "2026",
+      "status": "online",
+      "tags": {"pl": "WEB · GRA · 11 KRAIN · DARMOWA", "en": "WEB · GAME · 11 WORLDS · FREE · IN POLISH"},
+      "desc": {
+        "pl": "Biegnij królikiem przez łąkę, kuchnię babci, Saturna i podwodną grządkę. Każda kraina ma własną fizykę: wiatr, wysoka grawitacja, woda albo podłoga-trampolina. Plansze losują się w biegu, jest muzyka i dźwięki.",
+        "en": "Run as a rabbit through a meadow, Grandma's kitchen, Saturn and an underwater garden. Every world has its own physics: wind, heavy gravity, water or a trampoline floor. Levels are generated on the fly, with music and sound."
+      },
+      "image": "krolik.jpg",
+      "links": [{"pl": "Zagraj", "en": "Play", "url": "https://husk007.github.io/skoczny-krolik/"}, {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/skoczny-krolik"}]
+    },
+    {
       "id": "quiz", "group": "web", "name": {"pl": "Świąteczny quiz", "en": "Christmas Quiz"},
       "platform": "WEB", "version": "2026",
       "status": "online",
@@ -130,6 +142,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-29", "id": "skoczny-krolik", "pl": "Skoczny Królik: nowa gra w przeglądarce, 11 krain", "en": "Skoczny Królik: new browser game with 11 worlds"},
     {"date": "2026-12-29", "id": "vcmi-lan", "pl": "VCMI LAN: nowy projekt na stronie, szukamy testerów", "en": "VCMI LAN: added to the site, looking for testers"},
     {"date": "2026-12-29", "id": "drive-deck", "pl": "Drive Deck 1.0.0: nowa aplikacja na stronie, APK do pobrania", "en": "Drive Deck 1.0.0: added to the site, APK to download"},
     {"date": "2026-12-28", "id": "hania-tyska", "pl": "Hania i Tyśka 3D: nowa gra na stronie", "en": "Hannah & Tilly 3D: added to the site"},
