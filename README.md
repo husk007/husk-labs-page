@@ -1,6 +1,6 @@
 # husk-labs-page
 
-Dwujęzyczna strona pracowni **huSk** (husk-labs.com). Statyczny HTML, CSS i JS, bez zewnętrznych zależności.
+Dwujęzyczna strona pracowni **huSk** (husk-labs.com). Statyczny HTML, CSS i JS. Z zewnątrz wczytuje tylko reklamy i statystyki Google.
 
 | Adres | Zawartość |
 |---|---|
@@ -21,6 +21,7 @@ Plików `index.html` nie edytuj ręcznie, bo nadpisze je generator. GitHub Pages
 - **Projekty i dziennik zmian** (oba języki): `tools/projects.json`
 - **Pozostałe teksty** (PL i EN obok siebie): `tools/build.py`
 - **Wygląd i ruch:** `assets/style.css`, `assets/main.js`
+- **Reklamy i statystyki** (wszystkie strony pod husk-labs.com, także projekty z innych repo): `assets/tag.js`. Identyfikator Google Analytics wpisuje się w stałej `GA4`. `ads.txt` potwierdza konto AdSense.
 
 Po zmianie uruchom (wystarczy sam Python 3):
 
