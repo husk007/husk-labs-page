@@ -60,7 +60,7 @@ def ext(url, text, cls="link"):
 def head(title, desc, root, path, other):
     pl_url, en_url = (path, other) if LANG == "pl" else (other, path)
     return f"""<!doctype html>
-<html lang="{LANG}">
+<html lang="{LANG}" data-adsense>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -88,6 +88,8 @@ def head(title, desc, root, path, other):
 <link rel="stylesheet" href="{root}assets/style.css">
 <script>document.documentElement.classList.add('js')</script>
 <script src="{root}assets/main.js" defer></script>
+<script src="{root}assets/tag.js"></script>
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4257504702627586" crossorigin="anonymous"></script>
 </head>
 <body>
 <a class="skip" href="#main">{t('Przejdź do treści', 'Skip to content')}</a>
@@ -333,12 +335,21 @@ def privacy_page():
          [t(f"Tę stronę i wymienione na niej projekty prowadzi huSk. W sprawach prywatności pisz na {a('mailto:' + MAIL, MAIL)}.",
             f"This site and the projects listed on it are run by huSk. For privacy matters, write to {a('mailto:' + MAIL, MAIL)}.")]),
         (t("Ta strona", "This website"),
-         [t("Strona nie używa plików cookie, analityki, reklam ani formularzy. Kroje pisma i grafiki są serwowane z tego samego adresu co strona.",
-            "This site uses no cookies, analytics, ads or forms. Fonts and images are served from the same address as the site."),
+         [t("Strona nie ma formularzy. Kroje pisma i grafiki są serwowane z tego samego adresu co strona. Reklamy i statystyki opisuje następna część.",
+            "This site has no forms. Fonts and images are served from the same address as the site. Ads and analytics are covered in the next section."),
           t(f"Strona działa na GitHub Pages. GitHub może zapisywać adres IP odwiedzających ze względów bezpieczeństwa. Szczegóły opisuje {gh}.",
             f"The site is hosted on GitHub Pages. GitHub may log visitors’ IP addresses for security purposes. See {gh} for details."),
           t("Jeśli napiszesz maila, użyję Twojego adresu i treści wiadomości tylko po to, żeby odpowiedzieć i załatwić sprawę.",
             "If you email me, I will use your address and message only to reply and deal with your request.")]),
+        (t("Reklamy i statystyki Google", "Google ads and analytics"),
+         [t("Strony pod adresem husk-labs.com, także projekty przeglądarkowe, mogą wyświetlać reklamy Google AdSense i używać Google Analytics do liczenia odwiedzin. Quiz o Harrym Potterze nie ma reklam. Ekrany trwającej gry w quizach są bez reklam i bez statystyk.",
+            "Pages on husk-labs.com, including the browser projects, may show Google AdSense ads and use Google Analytics to count visits. The Harry Potter quiz has no ads. Screens of a quiz game in progress have neither ads nor analytics."),
+          t("Google i jego partnerzy otrzymują przy tym adres IP, adres odwiedzanej strony oraz dane o przeglądarce i urządzeniu. Mogą używać plików cookie i podobnych identyfikatorów, żeby dobierać reklamy na podstawie odwiedzin na tej i innych stronach, mierzyć ich skuteczność i zapobiegać nadużyciom.",
+            "Google and its partners receive your IP address, the address of the page you visit and details of your browser and device. They may use cookies and similar identifiers to choose ads based on your visits to this and other websites, measure their performance and prevent abuse."),
+          t("W Europejskim Obszarze Gospodarczym, Wielkiej Brytanii i Szwajcarii pliki cookie do reklam i statystyk wymagają Twojej zgody. Bez niej Google Analytics nie zapisuje niczego w przeglądarce i dostaje tylko ograniczone sygnały o wizycie. Zgodę możesz w każdej chwili wycofać w ustawieniach prywatności wyświetlanych na stronie albo usuwając jej pliki cookie.",
+            "In the European Economic Area, the UK and Switzerland, cookies for ads and analytics require your consent. Without it, Google Analytics stores nothing in your browser and receives only limited signals about the visit. You can withdraw consent at any time in the privacy settings shown on the page or by deleting the site’s cookies."),
+          t(f"Reklamy spersonalizowane możesz też wyłączyć w {a('https://myadcenter.google.com/', 'Centrum reklam Google')}. Więcej: {a('https://policies.google.com/technologies/partner-sites?hl=pl', 'jak Google używa danych ze stron partnerów')}.",
+            f"You can also turn off personalised ads in {a('https://myadcenter.google.com/', 'Google’s My Ad Center')}. More: {a('https://policies.google.com/technologies/partner-sites?hl=en', 'how Google uses data from partner sites')}.")]),
         ("Kod Paczki",
          [t(f"Aplikacja ma {kod}, która opisuje dostęp do powiadomień i SMS-ów oraz synchronizację z zegarkiem.",
             f"The app has {kod}, covering access to notifications and text messages and syncing with a watch.")]),
@@ -363,7 +374,7 @@ def privacy_page():
     title = t("Polityka prywatności | huSk Labs", "Privacy policy | huSk Labs")
     desc = t("Jakie dane przetwarza strona huSk Labs i projekty huSk.", "What data the huSk Labs website and huSk projects process.")
     return (head(title, desc, root, path, other) + header(root, "../", switch) + f"""<main id="main" class="wrap legal">
-<p class="label" data-scramble>{t('OBOWIĄZUJE OD 28.12.2026', 'EFFECTIVE 28 DECEMBER 2026')}</p>
+<p class="label" data-scramble>{t('OBOWIĄZUJE OD 29.12.2026', 'EFFECTIVE 29 DECEMBER 2026')}</p>
 <h1>{t('Polityka prywatności', 'Privacy policy')}</h1>
 {body}</main>
 """ + footer(root, "../", "./"))
