@@ -77,8 +77,8 @@
         "en": "An extension of VCMI, the open-source engine for Heroes of Might and Magic III. When you join a LAN game, the host sends the missing mods, the game switches to the same set on its own and restores your settings afterwards. Nothing to install or toggle on each device. Made so my wife and I could play together again despite different mods; built with the help of Claude. Requires your own original game files, which the project does not distribute. Heroes of Might and Magic is a trademark of Ubisoft; this project is not affiliated with them."
       },
       "links": [
-        {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/vcmi/tree/ccr-acf01786-wxedmj"},
-        {"pl": "Co zmienia fork", "en": "What the fork changes", "url": "https://github.com/husk007/vcmi/blob/ccr-acf01786-wxedmj/FORK.md"}
+        {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/vcmi"},
+        {"pl": "Jak to działa", "en": "How it works", "url": "https://github.com/husk007/vcmi/blob/develop/docs/developers/Lan_Mod_Synchronization.md"}
       ]
     },
     {
