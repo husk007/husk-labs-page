@@ -105,6 +105,18 @@
       "links": [{"pl": "Zagraj", "en": "Play", "url": "https://husk007.github.io/skoczny-krolik/"}, {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/skoczny-krolik"}]
     },
     {
+      "id": "hp-quiz", "group": "web", "name": {"pl": "Quiz o Harrym Potterze", "en": "Harry Potter Quiz"},
+      "platform": "WEB", "version": "2026",
+      "status": "online",
+      "tags": {"pl": "WEB · JS · WIELOOSOBOWA · DARMOWA", "en": "WEB · JS · MULTIPLAYER · FREE · IN POLISH"},
+      "desc": {
+        "pl": "800 pytań o książkach, filmach, serialu, magicznych zwierzętach i kulisach. Gracie na telefonach w barwach domów Hogwartu, wyniki widać na telewizorze, a w Zakazanej Czytelni czeka 40 artykułów. Nieoficjalny projekt fanowski.",
+        "en": "800 questions about the books, films, series, magical creatures and what happened behind the scenes. Play on your phones in Hogwarts house colours, follow the scores on a TV and read 40 articles in the Restricted Section. An unofficial fan project."
+      },
+      "image": "hp-quiz.jpg",
+      "links": [{"pl": "Zagraj", "en": "Play", "url": "https://husk007.github.io/hp-quiz/"}, {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/hp-quiz"}]
+    },
+    {
       "id": "quiz", "group": "web", "name": {"pl": "Świąteczny quiz", "en": "Christmas Quiz"},
       "platform": "WEB", "version": "2026",
       "status": "online",
@@ -142,6 +154,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-29", "id": "hp-quiz", "pl": "Quiz o Harrym Potterze: nowa gra na stronie, 800 pytań", "en": "Harry Potter Quiz: added to the site, 800 questions"},
     {"date": "2026-12-29", "id": "skoczny-krolik", "pl": "Skoczny Królik: nowa gra w przeglądarce, 11 krain", "en": "Skoczny Królik: new browser game with 11 worlds"},
     {"date": "2026-12-29", "id": "vcmi-lan", "pl": "VCMI LAN: nowy projekt na stronie, szukamy testerów", "en": "VCMI LAN: added to the site, looking for testers"},
     {"date": "2026-12-29", "id": "drive-deck", "pl": "Drive Deck 1.0.0: nowa aplikacja na stronie, APK do pobrania", "en": "Drive Deck 1.0.0: added to the site, APK to download"},
