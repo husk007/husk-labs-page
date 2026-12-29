@@ -93,6 +93,18 @@
       "links": [{"pl": "Pobierz z GitHuba", "en": "Get it on GitHub", "url": "https://github.com/husk007/Organize-ROMs-Script"}]
     },
     {
+      "id": "multiwersum", "group": "web", "name": "MULTIWERSUM Wiki",
+      "platform": "WEB", "version": "3.0",
+      "status": "online",
+      "tags": {"pl": "WEB · ENCYKLOPEDIA · 23 803 WPISY · DARMOWA", "en": "WEB · ENCYCLOPEDIA · 23,803 ENTRIES · FREE · IN POLISH"},
+      "desc": {
+        "pl": "Polska encyklopedia postaci z Marvela, DC i innych światów. Osobno opisuje wersje z komiksów, filmów, seriali i gier, a dwie z nich porównasz obok siebie. Część opisów opracowała AI na podstawie podanych źródeł. Nieoficjalny projekt fanowski.",
+        "en": "A Polish-language encyclopedia of characters from Marvel, DC and other worlds. Comic, film, series and game versions are described separately, and you can compare two side by side. Some entries were written by AI from the listed sources. An unofficial fan project."
+      },
+      "image": "multiwersum.jpg",
+      "links": [{"pl": "Otwórz stronę", "en": "Open site", "url": "https://husk007.github.io/MULTIWERSUM-WIKI/"}, {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/MULTIWERSUM-WIKI"}]
+    },
+    {
       "id": "skoczny-krolik", "group": "web", "name": "Skoczny Królik",
       "platform": "WEB", "version": "2026",
       "status": "online",
@@ -154,6 +166,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-30", "id": "multiwersum", "pl": "MULTIWERSUM Wiki: nowa encyklopedia postaci na stronie", "en": "MULTIWERSUM Wiki: character encyclopedia added to the site"},
     {"date": "2026-12-29", "id": "hp-quiz", "pl": "Quiz o Harrym Potterze: nowa gra na stronie, 800 pytań", "en": "Harry Potter Quiz: added to the site, 800 questions"},
     {"date": "2026-12-29", "id": "skoczny-krolik", "pl": "Skoczny Królik: nowa gra w przeglądarce, 11 krain", "en": "Skoczny Królik: new browser game with 11 worlds"},
     {"date": "2026-12-29", "id": "vcmi-lan", "pl": "VCMI LAN: nowy projekt na stronie, szukamy testerów", "en": "VCMI LAN: added to the site, looking for testers"},

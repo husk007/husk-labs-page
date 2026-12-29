@@ -361,7 +361,9 @@ def privacy_page():
           t("Świąteczny quiz i Quiz o Harrym Potterze łączą telefony graczy przez publiczne serwery MQTT. Imiona i odpowiedzi są szyfrowane kluczem z kodu gry. Kto zna kod, może dołączyć, więc nie podawaj w grze poufnych danych.",
             "Christmas Quiz and Harry Potter Quiz connect players’ phones through public MQTT servers. Names and answers are encrypted with a key derived from the game code. Anyone with the code can join, so don’t enter confidential data."),
           t("Etno Planszówki pobierają kroje pisma z Google Fonts, więc serwery Google otrzymują adres IP Twojego urządzenia.",
-            "Etno Planszówki loads its typefaces from Google Fonts, so Google’s servers receive your device’s IP address.")]),
+            "Etno Planszówki loads its typefaces from Google Fonts, so Google’s servers receive your device’s IP address."),
+          t("MULTIWERSUM Wiki pobiera opisy z Wikipedii, ich tłumaczenia z Tłumacza Google, a ilustracje z serwisów podanych przy profilach. Te serwisy otrzymują adres IP Twojego urządzenia, a Wikipedia i Google także treść zapytania.",
+            "MULTIWERSUM Wiki loads descriptions from Wikipedia, their translations from Google Translate and images from the sites credited on each profile. Those services receive your device’s IP address, and Wikipedia and Google also receive the query itself.")]),
         ("Organize ROMs",
          [t("Program działa na Twoim komputerze. Jeśli podasz własny klucz API, wysyła zapytania o tytuły gier do serwisu TheGamesDB, żeby pobrać ich opisy.",
             "The program runs on your computer. If you provide your own API key, it sends game titles to TheGamesDB to fetch their descriptions.")]),
@@ -376,7 +378,7 @@ def privacy_page():
     title = t("Polityka prywatności | huSk Labs", "Privacy policy | huSk Labs")
     desc = t("Jakie dane przetwarza strona huSk Labs i projekty huSk.", "What data the huSk Labs website and huSk projects process.")
     return (head(title, desc, root, path, other) + header(root, "../", switch) + f"""<main id="main" class="wrap legal">
-<p class="label" data-scramble>{t('OBOWIĄZUJE OD 29.12.2026', 'EFFECTIVE 29 DECEMBER 2026')}</p>
+<p class="label" data-scramble>{t('OBOWIĄZUJE OD 30.12.2026', 'EFFECTIVE 30 DECEMBER 2026')}</p>
 <h1>{t('Polityka prywatności', 'Privacy policy')}</h1>
 {body}</main>
 """ + footer(root, "../", "./"))
