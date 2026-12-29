@@ -2,7 +2,7 @@
 // Projekty wczytują ten plik z https://husk-labs.com/assets/tag.js, więc identyfikatory zmienia się tylko tutaj.
 (() => {
   const ADSENSE = 'ca-pub-4257504702627586';
-  const GA4 = ''; // identyfikator pomiaru „G-…”; puste = statystyki wyłączone
+  const GA4 = 'G-J09J9ESMEC'; // identyfikator pomiaru; puste = statystyki wyłączone
   const BEZ_REKLAM = ['/hp-quiz/'];
 
   // Lokalny podgląd, testy i kopie offline działają bez Google.
