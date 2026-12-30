@@ -117,6 +117,18 @@
       "links": [{"pl": "Zagraj", "en": "Play", "url": "https://husk007.github.io/skoczny-krolik/"}, {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/skoczny-krolik"}]
     },
     {
+      "id": "wieliczka-quiz", "group": "web", "name": {"pl": "Quiz o Wieliczce", "en": "Wieliczka Salt Mine Quiz"},
+      "platform": "WEB", "version": "2026",
+      "status": "online",
+      "tags": {"pl": "WEB · JS · WIELOOSOBOWA · 6 JĘZYKÓW · DARMOWA", "en": "WEB · JS · MULTIPLAYER · 6 LANGUAGES · FREE"},
+      "desc": {
+        "pl": "180 pytań o kopalni soli, legendach, górnikach i soli na świecie. Gracie na telefonach, wyniki widać na telewizorze, a w Solnej Czytelni czeka 12 artykułów. Można też zagrać samemu. Nieoficjalna strona miłośników Wieliczki.",
+        "en": "180 questions about the salt mine, its legends and miners, and salt around the world. Play on your phones, follow the scores on a TV and read 12 articles in the Salt Reading Room. You can also play solo. An unofficial fan site."
+      },
+      "image": "wieliczka-quiz.jpg",
+      "links": [{"pl": "Zagraj", "en": "Play", "url": "https://husk007.github.io/wieliczka-quiz/"}, {"pl": "Kod na GitHubie", "en": "Code on GitHub", "url": "https://github.com/husk007/wieliczka-quiz"}]
+    },
+    {
       "id": "hp-quiz", "group": "web", "name": {"pl": "Quiz o Harrym Potterze", "en": "Harry Potter Quiz"},
       "platform": "WEB", "version": "2026",
       "status": "online",
@@ -166,6 +178,7 @@
     }
   ],
   "log": [
+    {"date": "2026-12-30", "id": "wieliczka-quiz", "pl": "Quiz o Wieliczce: nowa gra na stronie, 180 pytań w 6 językach", "en": "Wieliczka Salt Mine Quiz: added to the site, 180 questions in 6 languages"},
     {"date": "2026-12-30", "id": "multiwersum", "pl": "MULTIWERSUM Wiki: nowa encyklopedia postaci na stronie", "en": "MULTIWERSUM Wiki: character encyclopedia added to the site"},
     {"date": "2026-12-29", "id": "hp-quiz", "pl": "Quiz o Harrym Potterze: nowa gra na stronie, 800 pytań", "en": "Harry Potter Quiz: added to the site, 800 questions"},
     {"date": "2026-12-29", "id": "skoczny-krolik", "pl": "Skoczny Królik: nowa gra w przeglądarce, 11 krain", "en": "Skoczny Królik: new browser game with 11 worlds"},
