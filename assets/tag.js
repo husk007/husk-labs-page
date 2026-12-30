@@ -3,7 +3,7 @@
 (() => {
   const ADSENSE = 'ca-pub-4257504702627586';
   const GA4 = 'G-J09J9ESMEC'; // identyfikator pomiaru; puste = statystyki wyłączone
-  const BEZ_REKLAM = ['/hp-quiz/'];
+  const BEZ_REKLAM = ['/hp-quiz/', '/MULTIWERSUM-WIKI/'];
 
   // Lokalny podgląd, testy i kopie offline działają bez Google.
   if (location.hostname !== 'husk-labs.com') return;
